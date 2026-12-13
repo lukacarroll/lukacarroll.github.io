@@ -1,0 +1,14 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+#header {
+  display: none;
+}
+
+section { margin-top: 20px; }
+
+.credits.left {
+  display: none;
+}
