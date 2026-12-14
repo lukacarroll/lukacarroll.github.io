@@ -23,7 +23,7 @@ Inverse monoids are a natural generalisation of groups. The bicyclic monoid $$B$
 
 **Complexity of the epimorphism problem onto monogenic inverse monoids** (2026)
 University of Technology Sydney. Supervised by Murray Elder.
-[Honours thesis (PDF)]({{ '/files/thesis.pdf' | relative_url }})
+[Honours thesis (PDF)]({{ '/files/l-carroll_hon-thesis.pdf' | relative_url }})
 
 ## Research projects
 
@@ -33,7 +33,7 @@ Bachelor of Mathematics capstone project (supported by a Western Sydney Universi
 
 **Presentations for the full-domain partition monoid and its singular ideal** (2024–25)  
 AMSI Summer Research Scholarship. Supervised by James East and Matthias Fresacher.
-[AMSI SRS Project Report (PDF)]({{ '/files/AMSI_SRS.pdf' | relative_url }})
+[AMSI SRS Project Report (PDF)]({{ '/files/pres_full_domain.pdf' | relative_url }})
 
 ## Talks
 
